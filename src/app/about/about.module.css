@@ -1,0 +1,121 @@
+.aboutPage {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4xl);
+}
+
+.hero {
+  text-align: center;
+  background: var(--gradient-primary);
+  color: var(--color-white);
+  padding: var(--space-3xl) var(--space-lg);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-md);
+}
+
+.heroTitle {
+  font-family: var(--font-heading);
+  font-size: var(--font-size-3xl);
+  font-weight: 800;
+  margin-bottom: var(--space-sm);
+  color: var(--color-white);
+}
+
+.heroDesc {
+  max-width: 600px;
+  margin: 0 auto;
+  font-size: var(--font-size-md);
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.storySection {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-3xl);
+  align-items: center;
+}
+
+.storyContent {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.storyTitle {
+  font-family: var(--font-heading);
+  font-size: var(--font-size-2xl);
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.storyText {
+  color: var(--color-text-light);
+  line-height: 1.7;
+}
+
+.storyImage {
+  position: relative;
+  aspect-ratio: 4/3;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+}
+
+.valuesSection {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  padding: var(--space-3xl) var(--space-lg);
+  border-radius: var(--radius-xl);
+  text-align: center;
+}
+
+.valuesGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-2xl);
+  margin-top: var(--space-2xl);
+}
+
+.valueCard {
+  background: var(--color-background);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-xl);
+  transition: all var(--transition-base);
+}
+
+.valueCard:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
+}
+
+.valueIcon {
+  font-size: 40px;
+  margin-bottom: var(--space-md);
+}
+
+.valueTitle {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: var(--font-size-md);
+  margin-bottom: var(--space-sm);
+  color: var(--color-text);
+}
+
+.valueText {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-light);
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .storySection {
+    grid-template-columns: 1fr;
+    gap: var(--space-xl);
+  }
+  
+  .valuesGrid {
+    grid-template-columns: 1fr;
+    gap: var(--space-md);
+  }
+}
